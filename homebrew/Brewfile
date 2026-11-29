@@ -16,8 +16,6 @@ brew "automake"
 brew "readline"
 # Official Amazon AWS command-line interface
 brew "awscli"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Core application library for C
@@ -30,6 +28,8 @@ brew "gmp"
 brew "coreutils"
 # GNU Transport Layer Security (TLS) Library
 brew "gnutls"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Emacs dependency management
 brew "cask"
 # Cloudflare Tunnel client (formerly Argo Tunnel)
