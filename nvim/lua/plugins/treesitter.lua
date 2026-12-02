@@ -75,6 +75,11 @@ return {
         "trouble",
         "csv",
         "tsv",
+        -- ui2 message and cmdline buffers. ui2 highlights the cmdline itself.
+        "cmd",
+        "dialog",
+        "msg",
+        "pager",
       }
 
       -- Auto-install parsers and enable highlighting on FileType

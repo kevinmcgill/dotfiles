@@ -1,3 +1,7 @@
+-- Experimental message and cmdline UI (Nvim 0.12). No "Press ENTER" prompts; `g<` opens the message pager. See `:help ui2`.
+-- Enable first, so that startup messages also use it.
+require("vim._core.ui2").enable()
+
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.uv.fs_stat(lazypath) then
   vim.fn.system({
