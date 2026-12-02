@@ -24,6 +24,7 @@ vim.cmd("set laststatus=3")           -- global status line, not one per window
 vim.cmd("set whichwrap+=<,>,[,],h,l") -- Allow specified keys that move the cursor left/right to move to the previous/next line in a wrap
 vim.cmd([[set iskeyword+=-]])
 vim.cmd("set diffopt+=vertical")      -- start diff mode in vertical split. See `:help diffopt`. Use :diffsplit and :diffthis to compare files
+vim.cmd("set diffopt+=inline:word")   -- highlight changed words in a changed line (default is inline:char)
 
 -- folding
 -- Single fold under cursor: use `za` to toggle a fold, `zc` to close a fold, and `zo` to open a fold.
