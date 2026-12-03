@@ -38,10 +38,10 @@ brew "cloudflared"
 brew "cmake"
 # Fix common misspellings in source code and text files
 brew "codespell"
-# TIFF library and utilities
-brew "libtiff"
 # Library for encoding and decoding .avif files
 brew "libavif"
+# TIFF library and utilities
+brew "libtiff"
 # NaCl networking and cryptography library
 brew "libsodium"
 # Granddaddy of HTML tools, with support for modern standards
@@ -66,8 +66,6 @@ brew "git-lfs"
 brew "go"
 # OpenType text shaping engine
 brew "harfbuzz"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
 # Library to render SVG files using Cairo
 brew "librsvg"
 # Graph visualization software from AT&T and Bell Labs
@@ -78,6 +76,8 @@ brew "gzip"
 brew "hunk"
 # Run and Test HTTP Requests with plain text and curl
 brew "hurl"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Kubernetes CLI To Manage Your Clusters In Style!
@@ -150,8 +150,11 @@ cask "dash"
 cask "docker-desktop"
 # Web browser
 cask "firefox"
+# IBM Plex Mono patched with Nerd Fonts developer icons
 cask "font-blex-mono-nerd-font"
+# Monaspace patched with Nerd Fonts developer icons
 cask "font-monaspice-nerd-font"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
 cask "font-symbols-only-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
