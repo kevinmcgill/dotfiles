@@ -153,13 +153,13 @@ vim.api.nvim_create_autocmd({ "TermOpen", "BufEnter" }, {
   end,
 })
 
--- Highlight when yanking (copying) text
---  Try it with `yap` in normal mode
---  See `:help vim.hl.on_yank()`
-vim.api.nvim_create_autocmd("TextYankPost", {
-  desc = "Highlight when yanking (copying) text",
+-- Highlight yanked and put text
+--  Try it with `yap` or `p` in normal mode
+--  See `:help vim.hl.hl_op()`
+vim.api.nvim_create_autocmd({ "TextYankPost", "TextPutPost" }, {
+  desc = "Highlight yanked and put text",
   group = vim.api.nvim_create_augroup("highlight-yank", { clear = true }),
   callback = function()
-    vim.hl.on_yank()
+    vim.hl.hl_op()
   end,
 })
