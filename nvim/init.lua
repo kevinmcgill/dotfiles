@@ -2,6 +2,11 @@
 -- Enable first, so that startup messages also use it.
 require("vim._core.ui2").enable()
 
+-- neo-tree owns directory buffers (see plugins/neo-tree.lua).
+-- Do not load netrw or the built-in "dir" browser (Nvim 0.13), so they do not compete. See `:help dir`.
+vim.g.loaded_netrwPlugin = 1
+vim.g.loaded_nvim_dir_plugin = 1
+
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.uv.fs_stat(lazypath) then
   vim.fn.system({
