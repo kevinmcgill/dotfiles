@@ -22,6 +22,6 @@ windows:
   -  terminal:
     - la
   -  docker:
-    - docker compose up --detach db elasticsearch redis cache ml-engine clamav mailhog gitleaks yamllint
+    - docker compose up --detach db elasticsearch redis cache ml-engine clamav mailpit gitleaks yamllint
     - lazydocker
 
