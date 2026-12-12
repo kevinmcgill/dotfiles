@@ -13,10 +13,10 @@ local config = {
       [vim.diagnostic.severity.HINT] = "",
     },
     numhl = {
-      [vim.diagnostic.severity.ERROR] = 'hl-DiagnosticError',
-      [vim.diagnostic.severity.WARN] = 'hl-DiagnosticWarn',
-      [vim.diagnostic.severity.INFO] = 'hl-DiagnosticInfo',
-      [vim.diagnostic.severity.HINT] = 'hl-DiagnosticHint',
+      [vim.diagnostic.severity.ERROR] = "DiagnosticError",
+      [vim.diagnostic.severity.WARN] = "DiagnosticWarn",
+      [vim.diagnostic.severity.INFO] = "DiagnosticInfo",
+      [vim.diagnostic.severity.HINT] = "DiagnosticHint",
     },
   },
   underline = {
