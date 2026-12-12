@@ -80,6 +80,7 @@ return {
         "dialog",
         "msg",
         "pager",
+        "directory",
       }
 
       -- Auto-install parsers and enable highlighting on FileType
