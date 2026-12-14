@@ -68,6 +68,7 @@ return {
         "mason",
         "mason_backdrop",
         "neo-tree",
+        "neo-tree-popup",
         "netrw",
         "oil",
         "qf",
